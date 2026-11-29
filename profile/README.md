@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maple-days/.github/main/profile/icon.png" width="148" alt="MapleDays icon">
+  <img src="icon.png" width="148" alt="MapleDays icon">
 </p>
 
 <h1 align="center">Maple Days</h1>
