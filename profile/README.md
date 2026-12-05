@@ -23,7 +23,8 @@
 如果玩得开心，可以在爱发电请我喝杯茶：
 
 <p align="center">
-  <a href="https://afdian.com/a/MFn233"><b>爱发电 · MFn233 →</b></a>
+  <a href="https://afdian.com/a/MFn233"><img alt="Afdian" src="https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-%E8%AF%B7%E6%88%91%E5%96%9D%E6%9D%AF%E8%8C%B6-946CE6?style=flat&labelColor=1b2028"></a>
+  <a href="https://center.mcmod.cn/863435/"><img alt="MC百科" src="https://img.shields.io/badge/MC%E7%99%BE%E7%A7%91-MFn233-2F7D32?style=flat&labelColor=1b2028"></a>
 </p>
 
 > 打赏完全自愿，不影响任何功能的获取——所有仓库都用 MIT 许可，源码和 jar 都能直接下载。
