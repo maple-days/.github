@@ -20,13 +20,13 @@
 
 本组织存放 MFn 为它制作的 mod 和工具。
 
-<img src="game1.png" alt="screenshot 1">
+<img src="game1.png" width="80%" alt="screenshot 1">
 
-<img src="game2.png" alt="screenshot 2">
+<img src="game2.png" width="80%" alt="screenshot 2">
 
-<img src="game3.png" alt="screenshot 3">
+<img src="game3.png" width="80%" alt="screenshot 3">
 
-<img src="game4.png" alt="screenshot 4">
+<img src="game4.png" width="80%" alt="screenshot 4">
 
 ### 许可
 
