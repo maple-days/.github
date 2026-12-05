@@ -12,6 +12,12 @@
   <code>Cleanroom</code> · <code>Forge 14.23.5</code> · <code>1.12.2 FOREVER</code>
 </p>
 
+<p align="center">
+  <a href="https://github.com/orgs/maple-days/discussions/categories/公告"><b>更新与发布 →</b></a>
+  ·
+  <a href="https://github.com/orgs/maple-days/discussions/categories/q-a">提问</a>
+</p>
+
 ---
 
 ## 这是什么
